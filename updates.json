@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:49:45.699Z",
+  "generated_at": "2026-11-30T08:50:28.650Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -8,6 +8,15 @@
     "translated_ko": 0
   },
   "items": [
+    {
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T20:26:12.428Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Writing effective tools for AI agents",
+      "summary": "Our most effective techniques for writing, evaluating, and refining tools for AI agents, including how to use Claude Code to improve them.",
+      "url": "https://www.anthropic.com/research/writing-tools-for-agents"
+    },
     {
       "date": "2026-11-25",
       "datetime": "2026-11-25T16:27:43.869Z",
@@ -142,15 +151,6 @@
       "title": "How AI assistance impacts the formation of coding skills",
       "summary": "A randomized trial with 52 developers found AI assistance lowered comprehension scores, except when used for explanations rather than delegation.",
       "url": "https://www.anthropic.com/research/AI-assistance-coding-skills"
-    },
-    {
-      "date": "2026-11-18",
-      "datetime": "2026-11-18T17:12:33.284Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "What 81,000 people told us about AI economics",
-      "summary": "Anthropic&#x27;s recent survey of 81,000 Claude users provides a way to connect people’s economic concerns with what we’ve quantified in Claude traffic.",
-      "url": "https://www.anthropic.com/research/81k-economics"
     },
     {
       "date": "2026-11-18",
