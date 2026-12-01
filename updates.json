@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:50:28.650Z",
+  "generated_at": "2026-12-01T16:26:48.404Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -9,22 +9,85 @@
   },
   "items": [
     {
-      "date": "2026-11-29",
-      "datetime": "2026-11-29T20:26:12.428Z",
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T13:29:32.658Z",
       "source": "anthropic-research",
       "source_label": "Anthropic Research",
-      "title": "Writing effective tools for AI agents",
-      "summary": "Our most effective techniques for writing, evaluating, and refining tools for AI agents, including how to use Claude Code to improve them.",
-      "url": "https://www.anthropic.com/research/writing-tools-for-agents"
+      "title": "Education Report: How educators use Claude",
+      "summary": "Research on 74,000 educator conversations shows how faculty use Claude for teaching, research, and building interactive learning tools.",
+      "url": "https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude"
     },
     {
-      "date": "2026-11-25",
-      "datetime": "2026-11-25T16:27:43.869Z",
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T13:29:02.900Z",
       "source": "anthropic-research",
       "source_label": "Anthropic Research",
-      "title": "Migrating our Messages API to Rust",
-      "summary": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
-      "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+      "title": "Economic Index: AI&#x27;s impact on software development",
+      "summary": "Data from the Anthropic Economic Index on how software developers are using Claude.",
+      "url": "https://www.anthropic.com/research/impact-software-development"
+    },
+    {
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T13:28:23.563Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Economic Index: Insights from Claude 3.7 Sonnet",
+      "summary": "The second update from the Anthropic Economic Index on how people are using AI.",
+      "url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7"
+    },
+    {
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T13:28:07.892Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Introducing the Anthropic Economic Index",
+      "summary": "Announcement of the new Anthropic Economic Index and description of the new data on AI use in occupations",
+      "url": "https://www.anthropic.com/research/the-anthropic-economic-index"
+    },
+    {
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T13:27:44.421Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Anthropic Education Report: How University Students Use Claude",
+      "summary": "AI systems are no longer just specialized research tools: they’re everyday academic companions. As AIs integrate more deeply into educational environments, we need to consider important questions about learning, assessment, and skill development. Until now, most discussions have relied on surveys and controlled experiments rather than direct evidence of how students naturally integrate AI into the",
+      "url": "https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude"
+    },
+    {
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T13:25:00.777Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Results from first Anthropic Public Record",
+      "summary": "Anthropic Public Record is a national survey of attitudes and opinions towards AI.",
+      "url": "https://www.anthropic.com/research/anthropic-public-record"
+    },
+    {
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T13:23:46.537Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Societal Impacts",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "url": "https://www.anthropic.com/research/team/societal-impacts"
+    },
+    {
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T13:23:22.934Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Interpretability",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "url": "https://www.anthropic.com/research/team/interpretability"
+    },
+    {
+      "date": "2026-11-30",
+      "datetime": "2026-11-30T22:30:49Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.333",
+      "summary": "- Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch\n- Added the ability for Claude to stop one running agent of a workflow while the others continue\n- Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit\n- Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
     },
     {
       "date": "2026-11-25",
@@ -34,33 +97,6 @@
       "title": "Claude Code v2.1.332",
       "summary": "- Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names\n- Added a `PreSkillShellCommand` hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start\n- Added \"Always deliver\" to the prompt for held messages from other sessions\n- Added a footer…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
-    },
-    {
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T17:02:51.779Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Alignment",
-      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "url": "https://www.anthropic.com/research/team/alignment"
-    },
-    {
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T06:56:52.923Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Interpretability",
-      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "url": "https://www.anthropic.com/research/team/interpretability"
-    },
-    {
-      "date": "2026-11-23",
-      "datetime": "2026-11-23T22:13:27.525Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Working with AI",
-      "summary": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
-      "url": "https://www.anthropic.com/research/working-with-ai"
     },
     {
       "date": "2026-11-23",
@@ -79,15 +115,6 @@
       "title": "Claude Code v2.1.330",
       "summary": "- Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after `claude auth login`, Claude Code applies the organization's settings and uses its cloud provider or gateway\n- Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic charts off in `/config`\n-…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
-    },
-    {
-      "date": "2026-11-20",
-      "datetime": "2026-11-20T18:45:25.849Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "LLMs are making formal software verification feasible at a much larger scale",
-      "summary": "Claude formally proved security properties in the compiled code of 123 open-source libraries. Along the way, it found bugs that had eluded detection for years.",
-      "url": "https://www.anthropic.com/research/formal-verification"
     },
     {
       "date": "2026-11-20",
@@ -133,24 +160,6 @@
       "title": "Expanding the Cyber Verification Program",
       "summary": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
       "url": "https://www.anthropic.com/news/cyber-verification-program"
-    },
-    {
-      "date": "2026-11-18",
-      "datetime": "2026-11-18T21:42:44.116Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Claude Fable 5.2 solves two open problems in the physics of black holes",
-      "summary": "Claude Fable 5.2 has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.",
-      "url": "https://www.anthropic.com/research/claude-black-hole-physics"
-    },
-    {
-      "date": "2026-11-18",
-      "datetime": "2026-11-18T17:12:33.285Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "How AI assistance impacts the formation of coding skills",
-      "summary": "A randomized trial with 52 developers found AI assistance lowered comprehension scores, except when used for explanations rather than delegation.",
-      "url": "https://www.anthropic.com/research/AI-assistance-coding-skills"
     },
     {
       "date": "2026-11-18",
@@ -286,15 +295,6 @@
       "title": "Claude Code v2.1.321",
       "summary": "- Added Claude Fable 5.2 (`claude-fable-5-2`), now the default Fable model — 1M context, $8/$40 per Mtok with $0.20/Mtok cache reads\n- Added `--settings <file>` to `claude remote-control`, which applies a settings file to every session it starts; if the file changes, no new session starts until you restart `claude remote-control`\n- Fixed MCP OAuth requests sending secrets such as refresh tokens…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321"
-    },
-    {
-      "date": "2026-11-06",
-      "datetime": "2026-11-06T17:04:01Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.319",
-      "summary": "- Changed auto mode with telemetry or feature flags off, including behind LLM gateways: calls the server can't check are asked about or denied, with no fallback to the built-in classifier; set `CLAUDE_CODE_AUTO_MODE_SERVER=0` to keep using it (Bedrock, Vertex and Foundry are unchanged)\n- Changed auto mode behind an LLM gateway: `CLAUDE_CODE_AUTO_MODE_SERVER=1` turns on the server-side check even…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319"
     }
   ]
 }
