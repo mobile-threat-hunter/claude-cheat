@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:21:45.228Z",
+  "generated_at": "2026-12-05T08:13:34.360Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -9,13 +9,40 @@
   },
   "items": [
     {
-      "date": "2026-12-03",
-      "datetime": "2026-12-03T23:47:46.030Z",
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T21:26:47.998Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Economics",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "url": "https://www.anthropic.com/research/team/economics"
+    },
+    {
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T19:59:32.280Z",
       "source": "anthropic-news",
       "source_label": "Anthropic News",
       "title": "Claude Science, an AI workbench for scientists",
       "summary": "Claude Science integrates the tools researchers use most, produces auditable artifacts, and provides flexible access to computing resources.",
       "url": "https://www.anthropic.com/news/claude-science-ai-workbench"
+    },
+    {
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T19:25:32Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.337",
+      "summary": "- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hold `Box` and…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+    },
+    {
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T19:19:20.399Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
     },
     {
       "date": "2026-12-03",
@@ -192,15 +219,6 @@
     },
     {
       "date": "2026-12-01",
-      "datetime": "2026-12-01T20:03:53.952Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Economics",
-      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "url": "https://www.anthropic.com/research/team/economics"
-    },
-    {
-      "date": "2026-12-01",
       "datetime": "2026-12-01T20:03:16.607Z",
       "source": "anthropic-research",
       "source_label": "Anthropic Research",
@@ -209,15 +227,6 @@
       "url": "https://www.anthropic.com/research/team/frontier-red-team",
       "title_ko": "Frontier Red Team",
       "summary_ko": "Anthropic의 Frontier Red Team이 AI 시스템을 스트레스 테스트해 현재 역량의 전체 범위를 파악하고 다음에 올 변화를 예측. 사이버보안 · 국가안보 · 자율 시스템 측면에서 AI의 함의를 근거 기반으로 분석합니다."
-    },
-    {
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T20:02:36.584Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Alignment",
-      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "url": "https://www.anthropic.com/research/team/alignment"
     },
     {
       "date": "2026-11-30",
@@ -290,15 +299,6 @@
       "title": "Claude Code v2.1.326",
       "summary": "- Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode\n- Added a startup warning when an `--allowedTools`, `--disallowedTools` or `--tools` value has an entry that doesn't look like a complete rule\n- Added a message explaining why MCP servers stop loading when an administrator adds `managed-mcp.json`…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326"
-    },
-    {
-      "date": "2026-11-13",
-      "datetime": "2026-11-13T20:40:01Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.325",
-      "summary": "- Fixed a security issue in how zstd-compressed responses are decoded\n- Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited a Jupyter notebook\n- Added a line under the error shown when your organization's policy blocks a request, saying how to continue: run `/rewind` and change the message, or run `/clear`\n- Added…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325"
     }
   ]
 }
