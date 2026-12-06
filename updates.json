@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:13:34.360Z",
+  "generated_at": "2026-12-06T07:58:58.700Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -8,6 +8,24 @@
     "translated_ko": 2
   },
   "items": [
+    {
+      "date": "2026-12-05",
+      "datetime": "2026-12-05T19:47:04.749Z",
+      "source": "anthropic-news",
+      "source_label": "Anthropic News",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "date": "2026-12-05",
+      "datetime": "2026-12-05T19:46:51.669Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
     {
       "date": "2026-12-04",
       "datetime": "2026-12-04T21:26:47.998Z",
@@ -34,15 +52,6 @@
       "title": "Claude Code v2.1.337",
       "summary": "- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hold `Box` and…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
-    },
-    {
-      "date": "2026-12-04",
-      "datetime": "2026-12-04T19:19:20.399Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
     },
     {
       "date": "2026-12-03",
@@ -198,15 +207,6 @@
       "title": "Introducing Claude Opus 4.5",
       "summary": "Claude Opus 4.5 is our new flagship model, with state-of-the-art coding and agentic performance at lower pricing.",
       "url": "https://www.anthropic.com/news/claude-opus-4-5"
-    },
-    {
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T03:00:59.132Z",
-      "source": "anthropic-news",
-      "source_label": "Anthropic News",
-      "title": "Introducing Claude Sonnet 4.5",
-      "summary": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building complex agents, and best model at using computers. ",
-      "url": "https://www.anthropic.com/news/claude-sonnet-4-5"
     },
     {
       "date": "2026-12-01",
