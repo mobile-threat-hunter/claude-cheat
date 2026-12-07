@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:58:58.700Z",
+  "generated_at": "2026-12-07T08:45:50.347Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -8,6 +8,15 @@
     "translated_ko": 2
   },
   "items": [
+    {
+      "date": "2026-12-06",
+      "datetime": "2026-12-06T13:34:20.585Z",
+      "source": "anthropic-news",
+      "source_label": "Anthropic News",
+      "title": "Anthropic announces closing of initial public offering",
+      "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    },
     {
       "date": "2026-12-05",
       "datetime": "2026-12-05T19:47:04.749Z",
@@ -198,15 +207,6 @@
       "title": "Introducing the Anthropic Cyber Mission",
       "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
       "url": "https://www.anthropic.com/news/anthropic-cyber-mission"
-    },
-    {
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T03:00:59.133Z",
-      "source": "anthropic-news",
-      "source_label": "Anthropic News",
-      "title": "Introducing Claude Opus 4.5",
-      "summary": "Claude Opus 4.5 is our new flagship model, with state-of-the-art coding and agentic performance at lower pricing.",
-      "url": "https://www.anthropic.com/news/claude-opus-4-5"
     },
     {
       "date": "2026-12-01",
