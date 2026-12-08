@@ -1,13 +1,40 @@
 {
-  "generated_at": "2026-12-07T08:45:50.347Z",
+  "generated_at": "2026-12-08T11:07:50.529Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
     "anthropic_engineering_count": 0,
     "claude_code_releases_count": 12,
-    "translated_ko": 2
+    "translated_ko": 1
   },
   "items": [
+    {
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T21:23:46Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.339",
+      "summary": "- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+    },
+    {
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T20:05:22.778Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Can coding agents accelerate social science?",
+      "summary": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
+      "url": "https://www.anthropic.com/research/social-science-rct"
+    },
+    {
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T18:49:12.585Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Coding Agents in the Social Sciences",
+      "summary": "How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months…",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03"
+    },
     {
       "date": "2026-12-06",
       "datetime": "2026-12-06T13:34:20.585Z",
@@ -145,15 +172,6 @@
     },
     {
       "date": "2026-12-02",
-      "datetime": "2026-12-02T07:43:29.295Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "How scientists use Claude to accelerate research",
-      "summary": "Labs at Stanford and MIT built Claude-powered systems that run genome-wide studies in minutes and automate gene cluster interpretation.",
-      "url": "https://www.anthropic.com/research/accelerating-scientific-research"
-    },
-    {
-      "date": "2026-12-02",
       "datetime": "2026-12-02T03:00:59.138Z",
       "source": "anthropic-news",
       "source_label": "Anthropic News",
@@ -218,17 +236,6 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
     },
     {
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T20:03:16.607Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Frontier Red Team",
-      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "url": "https://www.anthropic.com/research/team/frontier-red-team",
-      "title_ko": "Frontier Red Team",
-      "summary_ko": "Anthropic의 Frontier Red Team이 AI 시스템을 스트레스 테스트해 현재 역량의 전체 범위를 파악하고 다음에 올 변화를 예측. 사이버보안 · 국가안보 · 자율 시스템 측면에서 AI의 함의를 근거 기반으로 분석합니다."
-    },
-    {
       "date": "2026-11-30",
       "datetime": "2026-11-30T22:30:49Z",
       "source": "claude-code",
@@ -290,15 +297,6 @@
       "title": "Claude Code v2.1.327",
       "summary": "- Added a confirmation before `/install-github-app` changes a repository\n- Added `claude mcp add-json <name> -` to read the server's JSON from stdin, so tokens can stay off the command line; not available inside a Claude Code session\n- Added a line when a resumed session's earlier messages can't be loaded\n- Added a list in `/status` of broken agent, skill, command and output style files,…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327"
-    },
-    {
-      "date": "2026-11-16",
-      "datetime": "2026-11-16T22:11:05Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.326",
-      "summary": "- Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode\n- Added a startup warning when an `--allowedTools`, `--disallowedTools` or `--tools` value has an entry that doesn't look like a complete rule\n- Added a message explaining why MCP servers stop loading when an administrator adds `managed-mcp.json`…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326"
     }
   ]
 }
