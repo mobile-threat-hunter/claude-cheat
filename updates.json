@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:50:39.337Z",
+  "generated_at": "2026-12-10T14:43:21.512Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -9,6 +9,51 @@
   },
   "items": [
     {
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T20:36:35.215Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Economic Scenarios for Transformative AI",
+      "summary": "A framework for how AI could affect GDP growth, wages, and unemployment by 2030, illustrated with three scenarios: modest, substantial, and extreme.",
+      "url": "https://www.anthropic.com/research/working-papers/2026-02"
+    },
+    {
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T20:25:55Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.341",
+      "summary": "- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+    },
+    {
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T19:25:39.378Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "An Evidence Review of Worker Retraining",
+      "summary": "Can job training help workers displaced by AI? A review of 56 randomized US trials since 1973 examines the evidence on worker retraining.",
+      "url": "https://www.anthropic.com/research/working-papers/2026-01"
+    },
+    {
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T18:26:33.003Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "The political economy of multi-agent governance",
+      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "url": "https://www.anthropic.com/research/multi-agent-governance"
+    },
+    {
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T16:08:25.566Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+      "summary": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
       "date": "2026-12-08",
       "datetime": "2026-12-08T22:05:51Z",
       "source": "claude-code",
@@ -16,15 +61,6 @@
       "title": "Claude Code v2.1.340",
       "summary": "- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
-    },
-    {
-      "date": "2026-12-08",
-      "datetime": "2026-12-08T19:53:10.318Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
-      "summary": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
-      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
     },
     {
       "date": "2026-12-07",
@@ -127,39 +163,12 @@
     },
     {
       "date": "2026-12-03",
-      "datetime": "2026-12-03T19:05:01.815Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Looking back on the 2026 midterms",
-      "summary": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
-      "url": "https://www.anthropic.com/research/2026-midterms"
-    },
-    {
-      "date": "2026-12-03",
-      "datetime": "2026-12-03T16:05:18.153Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Containing AI agents with honeytokens",
-      "summary": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
-      "url": "https://www.anthropic.com/research/honeytokens"
-    },
-    {
-      "date": "2026-12-03",
       "datetime": "2026-12-03T00:17:36Z",
       "source": "claude-code",
       "source_label": "Claude Code",
       "title": "Claude Code v2.1.335",
       "summary": "- Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans\n- Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what you typed unless you arrow to a row\n- Added click to view: in fullscreen outside VS Code, in a git repository and a…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
-    },
-    {
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T19:23:51.443Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
-      "summary": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
-      "url": "https://www.anthropic.com/research/wellbeing-ai-use"
     },
     {
       "date": "2026-12-02",
@@ -288,15 +297,6 @@
       "title": "Claude Code v2.1.329",
       "summary": "- Added a trust dialog warning that says where a folder's hooks are declared\n- Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load\n- Added this session's scheduled tasks, `/loop` wakeups, the goal and this conversation's forks to `/tasks`; x stops one after asking\n- Added a \"Server message\" row to a server's page in…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329"
-    },
-    {
-      "date": "2026-11-19",
-      "datetime": "2026-11-19T01:14:04Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.328",
-      "summary": "- Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it\n- Added `\"onFailure\": \"block\"` for `mcp_tool` hooks, as for command and HTTP hooks: a hook whose call fails blocks the action\n- Added a warning when a message from a session that skips permission…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
     }
   ]
 }
