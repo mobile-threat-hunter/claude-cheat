@@ -1,21 +1,75 @@
 {
-  "generated_at": "2026-12-10T14:43:21.512Z",
+  "generated_at": "2026-12-11T15:33:47.997Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
     "anthropic_engineering_count": 0,
     "claude_code_releases_count": 12,
-    "translated_ko": 1
+    "translated_ko": 0
   },
   "items": [
     {
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T20:36:35.215Z",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T14:50:25.779Z",
+      "source": "anthropic-news",
+      "source_label": "Anthropic News",
+      "title": "Previewing the Model Hardware Standard",
+      "summary": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers. ",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
+    },
+    {
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T00:24:09.783Z",
+      "source": "anthropic-news",
+      "source_label": "Anthropic News",
+      "title": "Updating the alignment and AI R&amp;D risk assessments from our August Risk Report",
+      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T22:18:49.200Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Understanding the acceleration in AI capabilities",
+      "summary": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    },
+    {
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T22:04:55Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.345",
+      "summary": "- Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again\n- Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code\n- Added a notice for subscribers that fast mode draws from usage credits: at startup when…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+    },
+    {
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T22:02:16.649Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Recursive Self-Improvement and the Pace of AI Progress",
+      "summary": "An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04"
+    },
+    {
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T22:02:09.237Z",
       "source": "anthropic-research",
       "source_label": "Anthropic Research",
       "title": "Economic Scenarios for Transformative AI",
       "summary": "A framework for how AI could affect GDP growth, wages, and unemployment by 2030, illustrated with three scenarios: modest, substantial, and extreme.",
       "url": "https://www.anthropic.com/research/working-papers/2026-02"
+    },
+    {
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T22:01:49.414Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Coding agents in the social sciences",
+      "summary": "How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months…",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03"
     },
     {
       "date": "2026-12-09",
@@ -81,15 +135,6 @@
       "url": "https://www.anthropic.com/research/social-science-rct"
     },
     {
-      "date": "2026-12-07",
-      "datetime": "2026-12-07T18:49:12.585Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Coding Agents in the Social Sciences",
-      "summary": "How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months…",
-      "url": "https://www.anthropic.com/research/working-papers/2026-03"
-    },
-    {
       "date": "2026-12-06",
       "datetime": "2026-12-06T13:34:20.585Z",
       "source": "anthropic-news",
@@ -106,24 +151,6 @@
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-    },
-    {
-      "date": "2026-12-05",
-      "datetime": "2026-12-05T19:46:51.669Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-    },
-    {
-      "date": "2026-12-04",
-      "datetime": "2026-12-04T21:26:47.998Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Economics",
-      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "url": "https://www.anthropic.com/research/team/economics"
     },
     {
       "date": "2026-12-04",
@@ -225,26 +252,6 @@
       "url": "https://www.anthropic.com/news/claude-for-life-sciences"
     },
     {
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T03:00:59.135Z",
-      "source": "anthropic-news",
-      "source_label": "Anthropic News",
-      "title": "Introducing Claude Corps",
-      "summary": "Claude Corps is a national fellowship for early-career people passionate about extending the benefits of AI to communities across America.",
-      "url": "https://www.anthropic.com/news/claude-corps",
-      "title_ko": "Claude Corps 출범",
-      "summary_ko": "AI의 혜택을 미국 전역 지역사회로 확장하는 데 관심 있는 초년 경력자를 위한 국가 펠로우십 프로그램 'Claude Corps'를 시작합니다."
-    },
-    {
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T03:00:59.134Z",
-      "source": "anthropic-news",
-      "source_label": "Anthropic News",
-      "title": "Introducing the Anthropic Cyber Mission",
-      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "url": "https://www.anthropic.com/news/anthropic-cyber-mission"
-    },
-    {
       "date": "2026-12-01",
       "datetime": "2026-12-01T22:12:28Z",
       "source": "claude-code",
@@ -288,15 +295,6 @@
       "title": "Claude Code v2.1.330",
       "summary": "- Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after `claude auth login`, Claude Code applies the organization's settings and uses its cloud provider or gateway\n- Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic charts off in `/config`\n-…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
-    },
-    {
-      "date": "2026-11-19",
-      "datetime": "2026-11-19T22:14:41Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.329",
-      "summary": "- Added a trust dialog warning that says where a folder's hooks are declared\n- Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load\n- Added this session's scheduled tasks, `/loop` wakeups, the goal and this conversation's forks to `/tasks`; x stops one after asking\n- Added a \"Server message\" row to a server's page in…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329"
     }
   ]
 }
