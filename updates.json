@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:42:19.337Z",
+  "generated_at": "2026-12-15T19:45:06.920Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -9,17 +9,44 @@
   },
   "items": [
     {
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T19:54:56Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.346",
-      "summary": "- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T19:10:55.553Z",
+      "source": "anthropic-news",
+      "source_label": "Anthropic News",
+      "title": "Disrupting a deceptive recruitment operation",
+      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
     },
     {
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T14:50:25.779Z",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T19:04:52.121Z",
+      "source": "anthropic-news",
+      "source_label": "Anthropic News",
+      "title": "Updating the alignment and AI R&amp;D risk assessments from our August Risk Report",
+      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T10:00:13.188Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Anthropic Economic Index data release: December 2026",
+      "summary": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+    },
+    {
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T10:00:13.187Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    },
+    {
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T23:39:09.531Z",
       "source": "anthropic-news",
       "source_label": "Anthropic News",
       "title": "Previewing the Model Hardware Standard",
@@ -27,13 +54,40 @@
       "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
     },
     {
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T19:55:28Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.347",
+      "summary": "- Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps\n- Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once\n- Added a prompt in VS Code and background sessions before a…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+    },
+    {
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T14:46:53.321Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Recursive Self-Improvement and the Pace of AI Progress",
+      "summary": "An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04"
+    },
+    {
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T14:46:53.321Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Coding agents in the social sciences",
+      "summary": "How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months…",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03"
+    },
+    {
       "date": "2026-12-11",
-      "datetime": "2026-12-11T00:24:09.783Z",
-      "source": "anthropic-news",
-      "source_label": "Anthropic News",
-      "title": "Updating the alignment and AI R&amp;D risk assessments from our August Risk Report",
-      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-      "url": "https://www.anthropic.com/news/risk-report-updates"
+      "datetime": "2026-12-11T19:54:56Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.346",
+      "summary": "- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
     },
     {
       "date": "2026-12-10",
@@ -55,30 +109,12 @@
     },
     {
       "date": "2026-12-10",
-      "datetime": "2026-12-10T22:02:16.649Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Recursive Self-Improvement and the Pace of AI Progress",
-      "summary": "An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.",
-      "url": "https://www.anthropic.com/research/working-papers/2026-04"
-    },
-    {
-      "date": "2026-12-10",
       "datetime": "2026-12-10T22:02:09.237Z",
       "source": "anthropic-research",
       "source_label": "Anthropic Research",
       "title": "Economic Scenarios for Transformative AI",
       "summary": "A framework for how AI could affect GDP growth, wages, and unemployment by 2030, illustrated with three scenarios: modest, substantial, and extreme.",
       "url": "https://www.anthropic.com/research/working-papers/2026-02"
-    },
-    {
-      "date": "2026-12-10",
-      "datetime": "2026-12-10T22:01:49.414Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Coding agents in the social sciences",
-      "summary": "How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months…",
-      "url": "https://www.anthropic.com/research/working-papers/2026-03"
     },
     {
       "date": "2026-12-09",
@@ -108,15 +144,6 @@
       "url": "https://www.anthropic.com/research/multi-agent-governance"
     },
     {
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T16:08:25.566Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
-      "summary": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
-      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
-    },
-    {
       "date": "2026-12-08",
       "datetime": "2026-12-08T22:05:51Z",
       "source": "claude-code",
@@ -133,15 +160,6 @@
       "title": "Claude Code v2.1.339",
       "summary": "- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
-    },
-    {
-      "date": "2026-12-07",
-      "datetime": "2026-12-07T20:05:22.778Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Can coding agents accelerate social science?",
-      "summary": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
-      "url": "https://www.anthropic.com/research/social-science-rct"
     },
     {
       "date": "2026-12-06",
@@ -252,15 +270,6 @@
       "url": "https://www.anthropic.com/news/claude-opus-5"
     },
     {
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T03:00:59.135Z",
-      "source": "anthropic-news",
-      "source_label": "Anthropic News",
-      "title": "Claude for Life Sciences",
-      "summary": "Discover how Claude accelerates life sciences research with new scientific connectors, skills, and improved performance for drug discovery and clinical work.",
-      "url": "https://www.anthropic.com/news/claude-for-life-sciences"
-    },
-    {
       "date": "2026-12-01",
       "datetime": "2026-12-01T22:12:28Z",
       "source": "claude-code",
@@ -286,15 +295,6 @@
       "title": "Claude Code v2.1.332",
       "summary": "- Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names\n- Added a `PreSkillShellCommand` hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start\n- Added \"Always deliver\" to the prompt for held messages from other sessions\n- Added a footer…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
-    },
-    {
-      "date": "2026-11-23",
-      "datetime": "2026-11-23T21:34:41Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.331",
-      "summary": "- Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS\n- Added `oidc.groups_jsonpath` to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535)\n- Added an API connectivity section to `claude doctor` that reports whether the API can be…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
     }
   ]
 }
