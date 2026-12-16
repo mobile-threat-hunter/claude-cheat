@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:45:06.920Z",
+  "generated_at": "2026-12-16T11:52:15.670Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -8,6 +8,42 @@
     "translated_ko": 0
   },
   "items": [
+    {
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T11:39:59.860Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Understanding the acceleration in AI capabilities",
+      "summary": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    },
+    {
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T10:59:36.752Z",
+      "source": "anthropic-news",
+      "source_label": "Anthropic News",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    },
+    {
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T22:40:33.548Z",
+      "source": "anthropic-news",
+      "source_label": "Anthropic News",
+      "title": "Previewing the Model Hardware Standard",
+      "summary": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers. ",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
+    },
+    {
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T20:07:02Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.348",
+      "summary": "- Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image\n- Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it\n- Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
+    },
     {
       "date": "2026-12-15",
       "datetime": "2026-12-15T19:10:55.553Z",
@@ -46,15 +82,6 @@
     },
     {
       "date": "2026-12-14",
-      "datetime": "2026-12-14T23:39:09.531Z",
-      "source": "anthropic-news",
-      "source_label": "Anthropic News",
-      "title": "Previewing the Model Hardware Standard",
-      "summary": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers. ",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
-    },
-    {
-      "date": "2026-12-14",
       "datetime": "2026-12-14T19:55:28Z",
       "source": "claude-code",
       "source_label": "Claude Code",
@@ -88,15 +115,6 @@
       "title": "Claude Code v2.1.346",
       "summary": "- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
-    },
-    {
-      "date": "2026-12-10",
-      "datetime": "2026-12-10T22:18:49.200Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Understanding the acceleration in AI capabilities",
-      "summary": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
-      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
     },
     {
       "date": "2026-12-10",
@@ -261,15 +279,6 @@
       "url": "https://www.anthropic.com/news/claude-opus-4-6"
     },
     {
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T03:00:59.136Z",
-      "source": "anthropic-news",
-      "source_label": "Anthropic News",
-      "title": "Introducing Claude Opus 5",
-      "summary": "Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.",
-      "url": "https://www.anthropic.com/news/claude-opus-5"
-    },
-    {
       "date": "2026-12-01",
       "datetime": "2026-12-01T22:12:28Z",
       "source": "claude-code",
@@ -286,15 +295,6 @@
       "title": "Claude Code v2.1.333",
       "summary": "- Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch\n- Added the ability for Claude to stop one running agent of a workflow while the others continue\n- Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit\n- Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
-    },
-    {
-      "date": "2026-11-25",
-      "datetime": "2026-11-25T01:32:14Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.332",
-      "summary": "- Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names\n- Added a `PreSkillShellCommand` hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start\n- Added \"Always deliver\" to the prompt for held messages from other sessions\n- Added a footer…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
     }
   ]
 }
