@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:22:02.763Z",
+  "generated_at": "2026-12-18T05:45:12.135Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -8,6 +8,24 @@
     "translated_ko": 0
   },
   "items": [
+    {
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T18:35:15Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.352",
+      "summary": "- Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`\n- Added `pluginRedirects` managed setting: organizations can…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+    },
+    {
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T16:59:22.149Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Progress on provable inference for large language models",
+      "summary": "Sharing progress on a powerful type of cryptographic proof known as a zkSNARK, which is uniquely fit for provable inference.",
+      "url": "https://www.anthropic.com/research/provable-inference"
+    },
     {
       "date": "2026-12-16",
       "datetime": "2026-12-16T23:15:14Z",
@@ -189,15 +207,6 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
     },
     {
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T19:25:39.378Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "An Evidence Review of Worker Retraining",
-      "summary": "Can job training help workers displaced by AI? A review of 56 randomized US trials since 1973 examines the evidence on worker retraining.",
-      "url": "https://www.anthropic.com/research/working-papers/2026-01"
-    },
-    {
       "date": "2026-12-08",
       "datetime": "2026-12-08T22:05:51Z",
       "source": "claude-code",
@@ -259,15 +268,6 @@
       "title": "Joint statement on transition to post-quantum cryptography",
       "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-    },
-    {
-      "date": "2026-12-03",
-      "datetime": "2026-12-03T20:16:11Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.336",
-      "summary": "- Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console\n- Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console\n- Added identity…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
     },
     {
       "date": "2026-12-02",
