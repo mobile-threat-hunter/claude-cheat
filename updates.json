@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:45:12.135Z",
+  "generated_at": "2026-12-19T05:35:33.281Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -9,6 +9,69 @@
   },
   "items": [
     {
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T01:40:05.251Z",
+      "source": "anthropic-news",
+      "source_label": "Anthropic News",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T23:46:46.848Z",
+      "source": "anthropic-news",
+      "source_label": "Anthropic News",
+      "title": "Disrupting a deceptive recruitment operation",
+      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T20:34:55Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.353",
+      "summary": "- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+    },
+    {
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T20:06:18.362Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "AI for Scientific Discovery: How Researchers Use Claude",
+      "summary": "A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.",
+      "url": "https://www.anthropic.com/research/working-papers/2026-05"
+    },
+    {
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T20:06:18.361Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "How scientists use Claude",
+      "summary": "We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.",
+      "url": "https://www.anthropic.com/research/how-researchers-use-claude"
+    },
+    {
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T16:30:54.684Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Progress on provable inference for large language models",
+      "summary": "Sharing progress on a powerful type of cryptographic proof known as a zkSNARK, which is uniquely fit for provable inference.",
+      "url": "https://www.anthropic.com/research/provable-inference"
+    },
+    {
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T16:08:01.450Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "summary": "FlashProve is our open-source research prototype for proving that an AI provider&#x27;s replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove"
+    },
+    {
       "date": "2026-12-17",
       "datetime": "2026-12-17T18:35:15Z",
       "source": "claude-code",
@@ -16,15 +79,6 @@
       "title": "Claude Code v2.1.352",
       "summary": "- Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`\n- Added `pluginRedirects` managed setting: organizations can…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
-    },
-    {
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:59:22.149Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Progress on provable inference for large language models",
-      "summary": "Sharing progress on a powerful type of cryptographic proof known as a zkSNARK, which is uniquely fit for provable inference.",
-      "url": "https://www.anthropic.com/research/provable-inference"
     },
     {
       "date": "2026-12-16",
@@ -61,15 +115,6 @@
       "title": "Claude Code v2.1.349",
       "summary": "- Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues\n- Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin`\n- Added a sign-in prompt when…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
-    },
-    {
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T16:34:18.781Z",
-      "source": "anthropic-news",
-      "source_label": "Anthropic News",
-      "title": "Disrupting a deceptive recruitment operation",
-      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
     },
     {
       "date": "2026-12-16",
@@ -153,24 +198,6 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
     },
     {
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T14:46:53.321Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Recursive Self-Improvement and the Pace of AI Progress",
-      "summary": "An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.",
-      "url": "https://www.anthropic.com/research/working-papers/2026-04"
-    },
-    {
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T14:46:53.321Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Coding agents in the social sciences",
-      "summary": "How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months…",
-      "url": "https://www.anthropic.com/research/working-papers/2026-03"
-    },
-    {
       "date": "2026-12-11",
       "datetime": "2026-12-11T19:54:56Z",
       "source": "claude-code",
@@ -187,15 +214,6 @@
       "title": "Claude Code v2.1.345",
       "summary": "- Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again\n- Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code\n- Added a notice for subscribers that fast mode draws from usage credits: at startup when…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
-    },
-    {
-      "date": "2026-12-10",
-      "datetime": "2026-12-10T22:02:09.237Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Economic Scenarios for Transformative AI",
-      "summary": "A framework for how AI could affect GDP growth, wages, and unemployment by 2030, illustrated with three scenarios: modest, substantial, and extreme.",
-      "url": "https://www.anthropic.com/research/working-papers/2026-02"
     },
     {
       "date": "2026-12-09",
@@ -252,15 +270,6 @@
       "url": "https://www.anthropic.com/news/claude-science-ai-workbench"
     },
     {
-      "date": "2026-12-04",
-      "datetime": "2026-12-04T19:25:32Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.337",
-      "summary": "- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hold `Box` and…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
-    },
-    {
       "date": "2026-12-03",
       "datetime": "2026-12-03T23:14:46.823Z",
       "source": "anthropic-news",
@@ -286,15 +295,6 @@
       "title": "Fable 5&#x27;s cyber safeguards and our jailbreak framework",
       "summary": "What is and isn&#x27;t blocked by our cyber classifiers, and a first draft of our jailbreak severity framework",
       "url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework"
-    },
-    {
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T03:00:59.138Z",
-      "source": "anthropic-news",
-      "source_label": "Anthropic News",
-      "title": "Introducing Claude Haiku 4.5",
-      "summary": "Claude Haiku 4.5, our latest small model, is available today to all users.",
-      "url": "https://www.anthropic.com/news/claude-haiku-4-5"
     }
   ]
 }
