@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:35:33.281Z",
+  "generated_at": "2026-12-20T05:29:34.298Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -10,7 +10,7 @@
   "items": [
     {
       "date": "2026-12-19",
-      "datetime": "2026-12-19T01:40:05.251Z",
+      "datetime": "2026-12-19T16:01:24.149Z",
       "source": "anthropic-news",
       "source_label": "Anthropic News",
       "title": "Expanding our safeguards on AI research",
