@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:01:39.027Z",
+  "generated_at": "2026-12-22T06:55:54.967Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -8,6 +8,60 @@
     "translated_ko": 0
   },
   "items": [
+    {
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T05:55:45Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.355",
+      "summary": "- Bug fixes and reliability improvements",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
+    },
+    {
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T00:51:34.562Z",
+      "source": "anthropic-news",
+      "source_label": "Anthropic News",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T00:27:11.122Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "How AI is changing AI research",
+      "summary": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
+    {
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T19:35:06Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.354",
+      "summary": "- Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok\n- Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok\n- Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
+    },
+    {
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T18:40:56.003Z",
+      "source": "anthropic-news",
+      "source_label": "Anthropic News",
+      "title": "Updating Claude’s constitution",
+      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T17:47:59.405Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Sharing our current approach to aligning Claude",
+      "summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "url": "https://www.anthropic.com/research/aligning-claude"
+    },
     {
       "date": "2026-12-19",
       "datetime": "2026-12-19T16:01:24.149Z",
@@ -145,15 +199,6 @@
     },
     {
       "date": "2026-12-16",
-      "datetime": "2026-12-16T11:39:59.860Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Understanding the acceleration in AI capabilities",
-      "summary": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
-      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
-    },
-    {
-      "date": "2026-12-16",
       "datetime": "2026-12-16T10:59:36.752Z",
       "source": "anthropic-news",
       "source_label": "Anthropic News",
@@ -178,15 +223,6 @@
       "title": "Updating the alignment and AI R&amp;D risk assessments from our August Risk Report",
       "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
       "url": "https://www.anthropic.com/news/risk-report-updates"
-    },
-    {
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T10:00:13.188Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Anthropic Economic Index data release: December 2026",
-      "summary": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
-      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
     },
     {
       "date": "2026-12-14",
@@ -225,24 +261,6 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
     },
     {
-      "date": "2026-12-08",
-      "datetime": "2026-12-08T22:05:51Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.340",
-      "summary": "- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
-    },
-    {
-      "date": "2026-12-07",
-      "datetime": "2026-12-07T21:23:46Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.339",
-      "summary": "- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
-    },
-    {
       "date": "2026-12-06",
       "datetime": "2026-12-06T13:34:20.585Z",
       "source": "anthropic-news",
@@ -277,24 +295,6 @@
       "title": "Joint statement on transition to post-quantum cryptography",
       "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-    },
-    {
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T13:54:59.950Z",
-      "source": "anthropic-news",
-      "source_label": "Anthropic News",
-      "title": "Redeploying Claude Fable 5",
-      "summary": "Anthropic is redeploying Claude Fable 5 starting July 1, with updated cyber safeguards and a new jailbreak framework.",
-      "url": "https://www.anthropic.com/news/redeploying-fable-5"
-    },
-    {
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T13:54:20.757Z",
-      "source": "anthropic-news",
-      "source_label": "Anthropic News",
-      "title": "Fable 5&#x27;s cyber safeguards and our jailbreak framework",
-      "summary": "What is and isn&#x27;t blocked by our cyber classifiers, and a first draft of our jailbreak severity framework",
-      "url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework"
     }
   ]
 }
