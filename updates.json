@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:55:54.967Z",
+  "generated_at": "2026-12-23T06:24:07.696Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -8,6 +8,78 @@
     "translated_ko": 0
   },
   "items": [
+    {
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T03:05:04Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.357",
+      "summary": "- Bug fixes and reliability improvements",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+    },
+    {
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T01:42:36.440Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "summary": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
+    },
+    {
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T20:55:46.036Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "OSS Scanner: Early results and updates",
+      "summary": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T19:49:57.422Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "summary": "FlashProve is our open-source research prototype for proving that an AI provider&#x27;s replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove"
+    },
+    {
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T19:16:50.574Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Contextual retrieval in AI systems",
+      "summary": "Contextual retrieval improves how AI systems access and use information, reducing retrieval failures in large knowledge bases.",
+      "url": "https://www.anthropic.com/research/contextual-retrieval"
+    },
+    {
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T19:16:39.737Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "How we built our multi-agent research system",
+      "summary": "On the the engineering challenges and lessons learned from building Claude&#x27;s Research system",
+      "url": "https://www.anthropic.com/research/multi-agent-research-system"
+    },
+    {
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T18:45:18Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.356",
+      "summary": "- Bug fixes and reliability improvements",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+    },
+    {
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T16:46:53.780Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "How AI is changing AI research",
+      "summary": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
     {
       "date": "2026-12-22",
       "datetime": "2026-12-22T05:55:45Z",
@@ -25,15 +97,6 @@
       "title": "Piloting a speed limit on AI self-improvement",
       "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
       "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
-    },
-    {
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T00:27:11.122Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "How AI is changing AI research",
-      "summary": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
-      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
     },
     {
       "date": "2026-12-21",
@@ -99,33 +162,6 @@
       "url": "https://www.anthropic.com/research/working-papers/2026-05"
     },
     {
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T20:06:18.361Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "How scientists use Claude",
-      "summary": "We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.",
-      "url": "https://www.anthropic.com/research/how-researchers-use-claude"
-    },
-    {
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T16:30:54.684Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Progress on provable inference for large language models",
-      "summary": "Sharing progress on a powerful type of cryptographic proof known as a zkSNARK, which is uniquely fit for provable inference.",
-      "url": "https://www.anthropic.com/research/provable-inference"
-    },
-    {
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T16:08:01.450Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Progress on FlashProve: New features and improved efficiency",
-      "summary": "FlashProve is our open-source research prototype for proving that an AI provider&#x27;s replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
-      "url": "https://www.anthropic.com/research/progress-on-flashprove"
-    },
-    {
       "date": "2026-12-17",
       "datetime": "2026-12-17T18:35:15Z",
       "source": "claude-code",
@@ -154,15 +190,6 @@
     },
     {
       "date": "2026-12-16",
-      "datetime": "2026-12-16T19:06:11.713Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Anthropic Economic Index report: Undercurrents",
-      "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
-      "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
-    },
-    {
-      "date": "2026-12-16",
       "datetime": "2026-12-16T18:15:07Z",
       "source": "claude-code",
       "source_label": "Claude Code",
@@ -187,15 +214,6 @@
       "title": "Advancing the Model Hardware Standard with Arm",
       "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-    },
-    {
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T13:43:19.158Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
     },
     {
       "date": "2026-12-16",
@@ -241,24 +259,6 @@
       "title": "Claude Code v2.1.346",
       "summary": "- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
-    },
-    {
-      "date": "2026-12-10",
-      "datetime": "2026-12-10T22:04:55Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.345",
-      "summary": "- Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again\n- Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code\n- Added a notice for subscribers that fast mode draws from usage credits: at startup when…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
-    },
-    {
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T20:25:55Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.341",
-      "summary": "- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
     },
     {
       "date": "2026-12-06",
