@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:24:07.696Z",
+  "generated_at": "2026-12-24T06:33:12.787Z",
   "sources": {
     "anthropic_news_count": 12,
     "anthropic_research_count": 8,
@@ -8,6 +8,33 @@
     "translated_ko": 0
   },
   "items": [
+    {
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T03:55:01Z",
+      "source": "claude-code",
+      "source_label": "Claude Code",
+      "title": "Claude Code v2.1.358",
+      "summary": "- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+    },
+    {
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T20:39:44.224Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "Tools for building a golden library for all of mathematics",
+      "summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+    },
+    {
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T20:12:55.275Z",
+      "source": "anthropic-research",
+      "source_label": "Anthropic Research",
+      "title": "OSS Scanner: Early results and updates",
+      "summary": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
     {
       "date": "2026-12-23",
       "datetime": "2026-12-23T03:05:04Z",
@@ -25,15 +52,6 @@
       "title": "Will Claude discover dark matter? No, but it can help (a lot)",
       "summary": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
       "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
-    },
-    {
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T20:55:46.036Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "OSS Scanner: Early results and updates",
-      "summary": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
-      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
     },
     {
       "date": "2026-12-22",
@@ -153,15 +171,6 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
     },
     {
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T20:06:18.362Z",
-      "source": "anthropic-research",
-      "source_label": "Anthropic Research",
-      "title": "AI for Scientific Discovery: How Researchers Use Claude",
-      "summary": "A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.",
-      "url": "https://www.anthropic.com/research/working-papers/2026-05"
-    },
-    {
       "date": "2026-12-17",
       "datetime": "2026-12-17T18:35:15Z",
       "source": "claude-code",
@@ -250,15 +259,6 @@
       "title": "Claude Code v2.1.347",
       "summary": "- Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps\n- Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once\n- Added a prompt in VS Code and background sessions before a…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
-    },
-    {
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T19:54:56Z",
-      "source": "claude-code",
-      "source_label": "Claude Code",
-      "title": "Claude Code v2.1.346",
-      "summary": "- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
     },
     {
       "date": "2026-12-06",
