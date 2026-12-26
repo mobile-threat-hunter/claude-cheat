@@ -1,5 +1,5 @@
 {
-  "sample_size": 9010,
+  "sample_size": 9011,
   "filter": {
     "class": "Agent Skills",
     "min_body_length": 600,
@@ -9,7 +9,7 @@
     {
       "field": "description",
       "count": 8646,
-      "pct": 96.0
+      "pct": 95.9
     },
     {
       "field": "name",
@@ -84,7 +84,7 @@
   ],
   "description": {
     "length": {
-      "count": 9010,
+      "count": 9011,
       "min": 4,
       "p25": 132,
       "median": 300,
@@ -100,17 +100,17 @@
   },
   "body": {
     "length_chars": {
-      "count": 9010,
+      "count": 9011,
       "min": 602,
       "p25": 3175,
       "median": 4678,
-      "p75": 7833,
+      "p75": 7835,
       "p90": 14176,
       "max": 141519,
-      "mean": 7125.1
+      "mean": 7127.0
     },
     "heading_count": {
-      "count": 9010,
+      "count": 9011,
       "min": 0,
       "p25": 8,
       "median": 12,
@@ -120,7 +120,7 @@
       "mean": 17.8
     },
     "code_block_count": {
-      "count": 9010,
+      "count": 9011,
       "min": 0,
       "p25": 0,
       "median": 1,
