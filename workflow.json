@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T07:05:13.911780+00:00",
+  "generated_at": "2027-01-01T07:29:32.096101+00:00",
   "current_model": "opus-4.8",
-  "current_month": "2026-12",
+  "current_month": "2027-01",
   "snapshots": [
     {
       "model": "opus-4.8",
-      "month": "2026-12",
-      "label": "2026-12 · opus-4.8",
+      "month": "2027-01",
+      "label": "2027-01 · opus-4.8",
       "title": "Claude's recommended dev workflow",
       "subtitle": "The skills Claude would want loaded across a code project from kickoff to production! Start with Common; layer specialised tracks (Backend / Frontend / Mobile / Data·ML) on top when they apply!",
       "note": "Each pick cites an exemplar from the corpus when one exists. Click it to read the actual skill.",
